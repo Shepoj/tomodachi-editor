@@ -1,2 +1,92 @@
 CHECKSUM LOCATIONS : https://github.com/Brionjv/Tomodachi-Life-Save-Editor/blob/master/Tomodachi%20Life%20Save%20Editor/TLSE_crcxmodem.vb
 
+
+
+offset entre 2 mii ? 660 EUR? ig  590 JP
+
+
+
+ile : 
+    Public Sub Savefileregion()
+        If Filever_text.Text = "US" Or Filever_text.Text = "EU" Then
+            Money = &H1E4BB8
+            IslandName = &H1E4BCC
+            IslandPronun = &H1E4BF6
+            Problemsolved = &H1E4BC6
+            Weddings = &H1E4BC0
+            Childrenborn = &H1E4BC2
+            Travelreceived = &H1E4BBE
+            StreetPassencount = &H1E4BBC
+            Travelsent = &H1E4BC4
+            Islandaddress = &H20
+            itemcolor = &H1E4BEA
+            itemsent = &H1E4BE8
+        ElseIf Filever_text.Text = "JP" Then
+            Money = &H14BCA8
+            IslandName = &H14BCBC
+            Problemsolved = &H14BCB6
+            Weddings = &H14BCB0
+            Childrenborn = &H14BCB2
+            Travelreceived = &H14BCAE
+            StreetPassencount = &H14BCAC
+            Travelsent = &H14BCB4
+            Islandaddress = &H20
+            itemcolor = &H14BCD8
+            itemsent = &H14BCD6
+            Icon_pronun_islandname.Visible = False
+        ElseIf Filever_text.Text = "KR" Then
+            Money = &H1EFF68
+            IslandName = &H1EFF7C
+            IslandPronun = &H1EFFA6
+            Problemsolved = &H1EFF76
+            Weddings = &H1EFF70
+            Childrenborn = &H1EFF72
+            Travelreceived = &H1EFF6E
+            StreetPassencount = &H1EFF6C
+            Travelsent = &H1EFF74
+            Islandaddress = &H20
+            itemcolor = &H1EFF9A
+            itemsent = &H1EFF98
+        End If
+
+
+
+
+
+mii : 
+            If Filever_text.Text = "EU" Or Filever_text.Text = "US" Or Filever_text.Text = "KR" Then
+                If Select_mii.SelectedItem = Select_mii.Items.Item(0) Then
+                    firstname = &H1CD0
+                    lastname = &H1CF0
+                    nickname = &H1C8A
+                    pronunfirstname = &H1E92
+                    pronunlastname = &H1ED4
+                    pronunnickname = &H1E50
+                    creator = &H1CB8
+                    sharing = &H1CA0
+                    copying = &H1C71
+                    gender = &H1C88
+                    favcolor = &H1C89
+                    relationyou = &H1F2D
+                    growkid = &H22AE
+                    miisysid = &H1C74
+                    TLmiisysid = &H1D68
+                    originisland = &H1D58
+                    actualisland = &H1D4
+
+     ElseIf Filever_text.Text = "JP" Then
+                If Select_mii.SelectedItem = Select_mii.Items.Item(0) Then
+                    firstname = &H1CA0
+                    lastname = &H1CC0
+                    nickname = &H1C5A
+                    creator = &H1C88
+                    sharing = &H1C70
+                    copying = &H1C41
+                    gender = &H1C58
+                    favcolor = &H1C59
+                    relationyou = &H1E2D
+                    growkid = &H21AE
+                    miisysid = &H1C44
+                    TLmiisysid = &H1D38
+                    originisland = &H1D28
+                    actualisland = &H1D18
