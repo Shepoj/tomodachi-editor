@@ -1,0 +1,2 @@
+CHECKSUM LOCATIONS : https://github.com/Brionjv/Tomodachi-Life-Save-Editor/blob/master/Tomodachi%20Life%20Save%20Editor/TLSE_crcxmodem.vb
+
